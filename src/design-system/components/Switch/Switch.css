@@ -1,0 +1,57 @@
+/* Switch */
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+}
+.switch--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.switch__track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: inherit;
+  padding: 2px;
+  transition: background var(--transition-fast);
+}
+
+/* Off state */
+.switch__track { background: var(--color-neutral-300); }
+
+/* On state colors */
+.switch__track--green.switch__track--on { background: #34C759; }
+.switch__track--red.switch__track--on { background: var(--color-danger-500); }
+.switch__track--gray.switch__track--on { background: var(--color-neutral-500); }
+
+.switch__thumb {
+  display: block;
+  background: var(--color-white);
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+
+/* Off: align left, On: align right */
+.switch__track { justify-content: flex-start; }
+.switch__track--on { justify-content: flex-end; }
+
+/* Sizes */
+.switch--sm .switch__track { width: 32px; height: 18px; }
+.switch--sm .switch__thumb { width: 14px; height: 14px; }
+
+.switch--md .switch__track { width: 40px; height: 22px; }
+.switch--md .switch__thumb { width: 18px; height: 18px; }
+
+.switch--lg .switch__track { width: 48px; height: 26px; }
+.switch--lg .switch__thumb { width: 22px; height: 22px; }
+
+.switch__label {
+  font-size: var(--text-sm);
+  color: var(--color-secondary-800);
+  user-select: none;
+}

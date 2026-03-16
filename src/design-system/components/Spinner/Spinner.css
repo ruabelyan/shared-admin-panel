@@ -1,0 +1,7 @@
+.spinner {
+  display: inline-block;
+  border: 2.5px solid var(--color-neutral-200);
+  border-top-color: var(--color-primary-500);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}

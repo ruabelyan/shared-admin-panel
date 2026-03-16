@@ -1,0 +1,111 @@
+/* Select */
+.select-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  position: relative;
+}
+.select-wrapper--full { width: 100%; }
+
+.select-label {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-secondary-700);
+}
+
+.select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  font-family: var(--font-text);
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+  text-align: left;
+  width: 100%;
+}
+
+.select-trigger:hover:not(:disabled) {
+  border-color: var(--color-neutral-400);
+}
+
+.select-trigger--open {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px var(--color-primary-50);
+}
+
+.select-trigger--error {
+  border-color: var(--color-danger-500);
+}
+
+.select-trigger--sm { height: 28px; padding: 0 8px; font-size: var(--text-xs); }
+.select-trigger--md { height: 34px; padding: 0 10px; font-size: var(--text-sm); }
+.select-trigger--lg { height: 40px; padding: 0 12px; font-size: var(--text-base); }
+
+.select-trigger:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.select-value {
+  color: var(--color-secondary-900);
+}
+.select-placeholder {
+  color: var(--color-neutral-400);
+}
+
+.select-chevron {
+  flex-shrink: 0;
+  color: var(--color-neutral-400);
+  transition: transform var(--transition-fast);
+}
+.select-chevron--open {
+  transform: rotate(180deg);
+}
+
+/* Dropdown */
+.select-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 50;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.select-option {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  border: none;
+  background: none;
+  font-family: var(--font-text);
+  font-size: var(--text-sm);
+  color: var(--color-secondary-800);
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+}
+.select-option:hover {
+  background: var(--color-neutral-100);
+}
+.select-option--active {
+  background: var(--color-primary-50);
+  color: var(--color-primary-700);
+}
+
+.select-error {
+  font-size: var(--text-xs);
+  color: var(--color-danger-500);
+}

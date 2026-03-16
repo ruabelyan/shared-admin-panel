@@ -1,0 +1,132 @@
+.profile-page__header {
+  margin-bottom: 24px;
+}
+
+.profile-page__title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--color-secondary-900);
+  margin: 0 0 4px;
+}
+
+.profile-page__subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+  margin: 0;
+}
+
+.profile-page__card {
+  max-width: 560px;
+}
+
+.profile-page__profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+.profile-page__avatar {
+  flex-shrink: 0;
+}
+
+.profile-page__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.profile-page__name {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-secondary-900);
+  margin: 0;
+}
+
+.profile-page__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.profile-page__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+}
+
+.profile-page__meta-item svg {
+  color: var(--color-neutral-400);
+  flex-shrink: 0;
+}
+
+.profile-page__role-badge {
+  align-self: flex-start;
+}
+
+.profile-page__details {
+  margin-bottom: 24px;
+}
+
+.profile-page__section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-secondary-800);
+  margin: 0 0 16px;
+}
+
+.profile-page__section-title svg {
+  color: var(--color-primary-600);
+}
+
+.profile-page__dl {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+}
+
+.profile-page__row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.profile-page__row dt {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+  font-weight: 500;
+  margin: 0;
+}
+
+.profile-page__row dd {
+  font-size: var(--text-sm);
+  color: var(--color-secondary-800);
+  margin: 0;
+}
+
+.profile-page__id {
+  font-family: monospace;
+  font-size: 12px;
+  color: var(--color-neutral-600);
+}
+
+.profile-page__actions {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-neutral-100);
+}
+
+.profile-page__actions a {
+  text-decoration: none;
+}

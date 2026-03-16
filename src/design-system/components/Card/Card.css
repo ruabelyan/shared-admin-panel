@@ -1,0 +1,25 @@
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.card--pad-none { padding: 0; }
+.card--pad-sm { padding: 12px; }
+.card--pad-md { padding: 20px; }
+.card--pad-lg { padding: 28px; }
+
+.card__header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-neutral-100);
+  margin-bottom: 16px;
+}
+
+.card__body { }
+
+.card__footer {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-neutral-100);
+  margin-top: 16px;
+}

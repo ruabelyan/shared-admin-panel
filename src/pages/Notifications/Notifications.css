@@ -1,0 +1,221 @@
+.notifications-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.notifications-page__title {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--color-secondary-900);
+}
+
+.notifications-page__subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+  margin-top: 4px;
+}
+
+.notifications-page__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.notifications-page__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.notifications-page__list {
+  overflow: hidden;
+}
+
+/* Notification Item */
+.notif-item {
+  display: flex;
+  gap: 14px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-neutral-100);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  position: relative;
+}
+
+.notif-item:last-child {
+  border-bottom: none;
+}
+
+.notif-item:hover {
+  background: var(--color-neutral-50);
+}
+
+.notif-item--unread {
+  background: var(--color-primary-50);
+}
+.notif-item--unread:hover {
+  background: var(--color-primary-100);
+}
+
+.notif-item--clickable {
+  cursor: pointer;
+}
+.notif-item--clickable .notif-item__title {
+  color: var(--color-primary-700);
+}
+
+.notif-item__link-hint {
+  font-size: var(--text-xs);
+  color: var(--color-primary-600);
+  margin-left: 8px;
+}
+
+.notif-item__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.notif-item__icon--info {
+  background: var(--color-primary-100);
+  color: var(--color-primary-600);
+}
+.notif-item__icon--success {
+  background: var(--color-success-100);
+  color: var(--color-success-600);
+}
+.notif-item__icon--warning {
+  background: var(--color-warning-100);
+  color: var(--color-warning-600);
+}
+.notif-item__icon--error {
+  background: var(--color-danger-100);
+  color: var(--color-danger-600);
+}
+
+.notif-item__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notif-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.notif-item__title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-secondary-900);
+  line-height: 1.3;
+}
+
+.notif-item__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.notif-item__time {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-500);
+  white-space: nowrap;
+}
+
+.notif-item__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary-500);
+  flex-shrink: 0;
+}
+
+.notif-item__message {
+  font-size: var(--text-sm);
+  color: var(--color-secondary-600);
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.notif-item__footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notif-item__sender {
+  font-size: var(--text-xs);
+  color: var(--color-neutral-400);
+}
+
+.notif-item__actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.notif-item:hover .notif-item__actions {
+  opacity: 1;
+}
+
+.notif-item__action-btn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  color: var(--color-neutral-500);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.notif-item__action-btn:hover {
+  background: var(--color-primary-50);
+  color: var(--color-primary-600);
+}
+
+.notif-item__action-btn--delete:hover {
+  background: var(--color-danger-50);
+  color: var(--color-danger-600);
+}
+
+/* Empty state */
+.notifications-page__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px;
+  text-align: center;
+  color: var(--color-neutral-400);
+}
+
+.notifications-page__empty h3 {
+  font-size: var(--text-lg);
+  color: var(--color-secondary-700);
+  margin-top: 16px;
+  margin-bottom: 4px;
+}
+
+.notifications-page__empty p {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-500);
+}
